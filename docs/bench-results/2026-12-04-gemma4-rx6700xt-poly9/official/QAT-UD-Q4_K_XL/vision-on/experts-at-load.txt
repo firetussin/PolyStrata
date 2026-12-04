@@ -1,0 +1,7 @@
+load 1 (A-default-run1): loaded in 9.7 s; 2472 of 3840 routed experts in VRAM (7.7 GiB), 7 CPU threads
+load 2 (A-default-run2): loaded in 9.6 s; 2472 of 3840 routed experts in VRAM (7.7 GiB), 7 CPU threads
+load 3 (A-default-run3): loaded in 9.8 s; 2472 of 3840 routed experts in VRAM (7.7 GiB), 7 CPU threads
+load 4 (A-24000-run1): loaded in 9.7 s; 2472 of 3840 routed experts in VRAM (7.7 GiB), 7 CPU threads
+load 5 (A-24000-run2): loaded in 9.6 s; 2472 of 3840 routed experts in VRAM (7.7 GiB), 7 CPU threads
+load 6 (A-24000-run3): loaded in 9.7 s; 2472 of 3840 routed experts in VRAM (7.7 GiB), 7 CPU threads
+load 7 (B-strata_bench): loaded in 9.7 s; 2472 of 3840 routed experts in VRAM (7.7 GiB), 7 CPU threads

@@ -1,0 +1,21 @@
+--- load 1 (A-default-run1), engine started 12:08:37Z
+2026-12-04T12:08:36+00:00 <supervisor> Started <server-process> - [<supervisor>] <run-dir>/serve.sh.
+2026-12-04T12:08:41+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, API key required)
+--- load 2 (A-default-run2), engine started 12:09:04Z
+2026-12-04T12:09:03+00:00 <supervisor> Started <server-process> - [<supervisor>] <run-dir>/serve.sh.
+2026-12-04T12:09:09+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, API key required)
+--- load 3 (A-default-run3), engine started 12:09:32Z
+2026-12-04T12:09:30+00:00 <supervisor> Started <server-process> - [<supervisor>] <run-dir>/serve.sh.
+2026-12-04T12:09:36+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, API key required)
+--- load 4 (A-24000-run1), engine started 12:09:59Z
+2026-12-04T12:09:58+00:00 <supervisor> Started <server-process> - [<supervisor>] <run-dir>/serve.sh.
+2026-12-04T12:10:03+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, API key required)
+--- load 5 (A-24000-run2), engine started 12:10:51Z
+2026-12-04T12:10:50+00:00 <supervisor> Started <server-process> - [<supervisor>] <run-dir>/serve.sh.
+2026-12-04T12:10:56+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, API key required)
+--- load 6 (A-24000-run3), engine started 12:11:43Z
+2026-12-04T12:11:42+00:00 <supervisor> Started <server-process> - [<supervisor>] <run-dir>/serve.sh.
+2026-12-04T12:11:48+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, API key required)
+--- load 7 (B-strata_bench), engine started 12:12:36Z
+2026-12-04T12:12:34+00:00 <supervisor> Started <server-process> - [<supervisor>] <run-dir>/serve.sh.
+2026-12-04T12:12:40+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, API key required)

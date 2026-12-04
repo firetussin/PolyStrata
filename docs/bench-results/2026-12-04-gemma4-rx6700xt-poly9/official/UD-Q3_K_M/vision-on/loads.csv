@@ -1,0 +1,8 @@
+load,run,engine_started_utc,requests_logged_by_engine,server_ready_line_says_images_on,image_encoder_started_during_load
+1,A-default-run1,20:01:15Z,3,True,False
+2,A-default-run2,20:01:47Z,3,True,False
+3,A-default-run3,20:02:19Z,3,True,False
+4,A-24000-run1,20:02:51Z,2,True,False
+5,A-24000-run2,20:03:47Z,2,True,False
+6,A-24000-run3,20:04:43Z,2,True,False
+7,B-strata_bench,20:05:38Z,42,True,True

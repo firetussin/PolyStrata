@@ -1,0 +1,65 @@
+Using the PolyStrata server already running at http://127.0.0.1:8080.
+Note: the server runs 1 request(s) at a time (--batch), so 2 clients will partly wait their turn.
+Running the suite (about 3-10 minutes) ...
+warming up (not measured) ...
+  calibrated: about 1.00 tokens per word
+chat: 3 short questions x 3 runs, up to 100 new tokens
+  run 1 q1: decode 88.2 tok/s, first token 0.568 s, 100 tokens
+  run 1 q2: decode 73.0 tok/s, first token 1.15 s, 100 tokens
+  run 1 q3: decode 64.8 tok/s, first token 0.677 s, 100 tokens
+  run 2 q1: decode 97.0 tok/s, first token 0.668 s, 100 tokens
+  run 2 q2: decode 74.1 tok/s, first token 0.641 s, 100 tokens
+  run 2 q3: decode 72.0 tok/s, first token 0.656 s, 100 tokens
+  run 3 q1: decode 95.5 tok/s, first token 0.681 s, 100 tokens
+  run 3 q2: decode 72.1 tok/s, first token 0.641 s, 100 tokens
+  run 3 q3: decode 72.3 tok/s, first token 0.662 s, 100 tokens
+4K prompt: 3 fresh prompts of about 4096 tokens, 24 new tokens
+  run 1: 4101 tokens, prompt 1055.8 tok/s (0 reused), first token 3.937 s
+  run 2: 4101 tokens, prompt 1164.9 tok/s (0 reused), first token 4.078 s
+  run 3: 4101 tokens, prompt 1034.0 tok/s (0 reused), first token 4.202 s
+16K prompt: 3 fresh prompts of about 16384 tokens, 24 new tokens
+  run 1: 16390 tokens, prompt 1047.1 tok/s (0 reused), first token 16.007 s
+  run 2: 16390 tokens, prompt 961.5 tok/s (0 reused), first token 17.844 s
+  run 3: 16390 tokens, prompt 1044.3 tok/s (0 reused), first token 15.945 s
+agent: a session of 6 turns with four tools, x 3 runs (corpus: repo_docs)
+  run 1 turn 0: prompt 396, reused 0, read 396, first token 1.258 s
+  run 1 turn 1: prompt 4058, reused 389, read 3669, first token 5.508 s
+  run 1 turn 2: prompt 5773, reused 4051, read 1722, first token 2.735 s
+  run 1 turn 3: prompt 9247, reused 5766, read 3481, first token 4.564 s
+  run 1 turn 4: prompt 12154, reused 9240, read 2914, first token 3.785 s
+  run 1 turn 5: prompt 15259, reused 12147, read 3112, first token 4.722 s
+  run 2 turn 0: prompt 396, reused 0, read 396, first token 0.973 s
+  run 2 turn 1: prompt 4058, reused 389, read 3669, first token 3.714 s
+  run 2 turn 2: prompt 5770, reused 4051, read 1719, first token 2.736 s
+  run 2 turn 3: prompt 9244, reused 5763, read 3481, first token 4.411 s
+  run 2 turn 4: prompt 12152, reused 9237, read 2915, first token 3.796 s
+  run 2 turn 5: prompt 15257, reused 12145, read 3112, first token 4.721 s
+  run 3 turn 0: prompt 396, reused 0, read 396, first token 0.968 s
+  run 3 turn 1: prompt 4058, reused 389, read 3669, first token 3.665 s
+  run 3 turn 2: prompt 5770, reused 4051, read 1719, first token 2.777 s
+  run 3 turn 3: prompt 9250, reused 5763, read 3487, first token 4.465 s
+  run 3 turn 4: prompt 12156, reused 9243, read 2913, first token 3.861 s
+  run 3 turn 5: prompt 15261, reused 12149, read 3112, first token 4.765 s
+concurrency: 2 requests at once x 3 rounds, 128 new tokens each
+  round 1: 256 tokens in 5.4 s = 47.7 tok/s total
+  round 2: 256 tokens in 5.2 s = 49.2 tok/s total
+  round 3: 256 tokens in 5.1 s = 49.8 tok/s total
+32K prompt: skipped (the context is 32768 tokens)
+
+Results (median, range over the runs):
+  chat decode tok/s                     73.00   (64.80 - 97.00, n=9)
+  chat first token (s)                   0.66   (0.57 - 1.15, n=9)
+  4K prompt tok/s                     1055.80   (1034.00 - 1164.90, n=3)
+  4K first token (s)                     4.08   (3.94 - 4.20, n=3)
+  16K prompt tok/s                    1044.30   (961.50 - 1047.10, n=3)
+  16K first token (s)                   16.01   (15.95 - 17.84, n=3)
+  agent cache hit %                     67.95   (67.95 - 67.95, n=3)
+  agent re-read tokens/session         265.00   (263.00 - 267.00, n=3)
+  agent turn first token (s)             3.86   (2.73 - 5.51, n=15)
+  agent decode tok/s                    72.60   (59.20 - 81.10, n=15)
+  2 clients total tok/s                 49.19   (47.70 - 49.84, n=3)
+  (0 failed request(s), 1 skipped test(s): see the report)
+
+Report: <run-dir>/results-voff/B/2026-12-04-community-unknown-gemma-4-26b-a4b-ud-q4-k-m/README.md
+Share it: open a pull request that adds the folder <run-dir>/results-voff/B/2026-12-04-community-unknown-gemma-4-26b-a4b-ud-q4-k-m (see docs/COMMUNITY_BENCHMARKS.md), or paste README.md into a GitHub issue. Home folders, user and host names and IP addresses are already replaced; read it once before you share it.
+For results other people can compare with, run the standard benchmark: strata bench run (docs/BENCHMARK_PROTOCOL.md).

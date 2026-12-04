@@ -1,0 +1,17 @@
+{
+ "image": "docs/media/terminal-monitor.png (PolyStrata v0.2.20-poly.9)",
+ "image_sha256": "bd9d03b047338bb9d9d055090e7fc3e03d70d9f1a6f8d68876dc2baafb9103ef",
+ "question": "Describe this image in two or three sentences: what kind of screen is it and what information does it show?",
+ "elapsed_s": 11.66,
+ "usage": {
+  "prompt_tokens": 312,
+  "completion_tokens": 67,
+  "total_tokens": 379,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "content": "This is a technical monitoring dashboard, likely a command-line interface (CLI) or terminal-based web application, used to track the performance of an AI model. It displays real-time telemetry such as GPU load, VRAM usage, processing speed (tokens per second), power consumption, and a log of recent processing requests.",
+ "reasoning_chars": 0
+}

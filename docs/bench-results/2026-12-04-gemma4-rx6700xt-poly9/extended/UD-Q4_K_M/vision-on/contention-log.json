@@ -1,0 +1,218 @@
+[
+ {
+  "label": "4K",
+  "tokens": 4096,
+  "runs": 3,
+  "metrics_before": {
+   "since": 1796420134.1242726,
+   "requests": 0,
+   "prompt_tokens": 0,
+   "reused": 0,
+   "output_tokens": 0,
+   "prompt_ms": 0.0,
+   "decode_ms": 0.0,
+   "drafts_offered": 0,
+   "drafts_accepted": 0
+  },
+  "metrics_after": {
+   "since": 1796420134.1242726,
+   "requests": 3,
+   "prompt_tokens": 11244,
+   "reused": 0,
+   "output_tokens": 72,
+   "prompt_ms": 11408.8,
+   "decode_ms": 1770.6999999999998,
+   "drafts_offered": 52,
+   "drafts_accepted": 35
+  }
+ },
+ {
+  "label": "16K",
+  "tokens": 16384,
+  "runs": 3,
+  "metrics_before": {
+   "since": 1796420134.1242726,
+   "requests": 3,
+   "prompt_tokens": 11244,
+   "reused": 0,
+   "output_tokens": 72,
+   "prompt_ms": 11408.8,
+   "decode_ms": 1770.6999999999998,
+   "drafts_offered": 52,
+   "drafts_accepted": 35
+  },
+  "metrics_after": {
+   "since": 1796420134.1242726,
+   "requests": 6,
+   "prompt_tokens": 56004,
+   "reused": 0,
+   "output_tokens": 144,
+   "prompt_ms": 54664.8,
+   "decode_ms": 3071.1999999999994,
+   "drafts_offered": 109,
+   "drafts_accepted": 76
+  }
+ },
+ {
+  "label": "32K",
+  "tokens": 32768,
+  "runs": 3,
+  "metrics_before": {
+   "since": 1796420134.1242726,
+   "requests": 6,
+   "prompt_tokens": 56004,
+   "reused": 0,
+   "output_tokens": 144,
+   "prompt_ms": 54664.8,
+   "decode_ms": 3071.1999999999994,
+   "drafts_offered": 109,
+   "drafts_accepted": 76
+  },
+  "metrics_after": {
+   "since": 1796420134.1242726,
+   "requests": 9,
+   "prompt_tokens": 145446,
+   "reused": 0,
+   "output_tokens": 216,
+   "prompt_ms": 157474.80000000002,
+   "decode_ms": 4746.599999999999,
+   "drafts_offered": 186,
+   "drafts_accepted": 114
+  }
+ },
+ {
+  "label": "64K",
+  "tokens": 65536,
+  "runs": 3,
+  "metrics_before": {
+   "since": 1796420134.1242726,
+   "requests": 9,
+   "prompt_tokens": 145446,
+   "reused": 0,
+   "output_tokens": 216,
+   "prompt_ms": 157474.80000000002,
+   "decode_ms": 4746.599999999999,
+   "drafts_offered": 186,
+   "drafts_accepted": 114
+  },
+  "metrics_after": {
+   "since": 1796420134.1242726,
+   "requests": 12,
+   "prompt_tokens": 324255,
+   "reused": 0,
+   "output_tokens": 288,
+   "prompt_ms": 442792.5,
+   "decode_ms": 6647.7,
+   "drafts_offered": 253,
+   "drafts_accepted": 151
+  }
+ },
+ {
+  "label": "128K",
+  "tokens": 131072,
+  "runs": 3,
+  "metrics_before": {
+   "since": 1796420134.1242726,
+   "requests": 12,
+   "prompt_tokens": 324255,
+   "reused": 0,
+   "output_tokens": 288,
+   "prompt_ms": 442792.5,
+   "decode_ms": 6647.7,
+   "drafts_offered": 253,
+   "drafts_accepted": 151
+  },
+  "metrics_after": {
+   "since": 1796420134.1242726,
+   "requests": 15,
+   "prompt_tokens": 681801,
+   "reused": 0,
+   "output_tokens": 360,
+   "prompt_ms": 1340124.2,
+   "decode_ms": 9247.099999999999,
+   "drafts_offered": 312,
+   "drafts_accepted": 184
+  }
+ },
+ {
+  "label": "192K",
+  "tokens": 196608,
+  "runs": 1,
+  "metrics_before": {
+   "since": 1796420134.1242726,
+   "requests": 15,
+   "prompt_tokens": 681801,
+   "reused": 0,
+   "output_tokens": 360,
+   "prompt_ms": 1340124.2,
+   "decode_ms": 9247.099999999999,
+   "drafts_offered": 312,
+   "drafts_accepted": 184
+  },
+  "metrics_after": {
+   "since": 1796420134.1242726,
+   "requests": 16,
+   "prompt_tokens": 860562,
+   "reused": 0,
+   "output_tokens": 384,
+   "prompt_ms": 1953565.4,
+   "decode_ms": 10294.999999999998,
+   "drafts_offered": 330,
+   "drafts_accepted": 194
+  }
+ },
+ {
+  "label": "max-262144",
+  "tokens": 261844,
+  "runs": 1,
+  "metrics_before": {
+   "since": 1796420134.1242726,
+   "requests": 16,
+   "prompt_tokens": 860562,
+   "reused": 0,
+   "output_tokens": 384,
+   "prompt_ms": 1953565.4,
+   "decode_ms": 10294.999999999998,
+   "drafts_offered": 330,
+   "drafts_accepted": 194
+  },
+  "metrics_after": {
+   "since": 1796420134.1242726,
+   "requests": 17,
+   "prompt_tokens": 1098628,
+   "reused": 0,
+   "output_tokens": 408,
+   "prompt_ms": 2990210.0999999996,
+   "decode_ms": 11690.499999999998,
+   "drafts_offered": 344,
+   "drafts_accepted": 202
+  }
+ },
+ {
+  "label": "fill-262144",
+  "tokens": 273890,
+  "runs": 1,
+  "metrics_before": {
+   "since": 1796420134.1242726,
+   "requests": 17,
+   "prompt_tokens": 1098628,
+   "reused": 0,
+   "output_tokens": 408,
+   "prompt_ms": 2990210.0999999996,
+   "decode_ms": 11690.499999999998,
+   "drafts_offered": 344,
+   "drafts_accepted": 202
+  },
+  "metrics_after": {
+   "since": 1796420134.1242726,
+   "requests": 18,
+   "prompt_tokens": 1347645,
+   "reused": 0,
+   "output_tokens": 432,
+   "prompt_ms": 4117100.0999999996,
+   "decode_ms": 12903.399999999998,
+   "drafts_offered": 366,
+   "drafts_accepted": 215
+  }
+ }
+]

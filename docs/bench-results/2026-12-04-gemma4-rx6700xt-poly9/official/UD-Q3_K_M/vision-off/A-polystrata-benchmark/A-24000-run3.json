@@ -1,0 +1,41 @@
+{
+ "model": "gemma-4-26b-a4b-ud-q3_k_m",
+ "backend": "gemma4",
+ "quantization": "UD-Q3_K_M",
+ "context": 32768,
+ "max_tokens": 256,
+ "runs": [
+  {
+   "prompt": "short",
+   "prompt_tokens": 23,
+   "output_tokens": 65,
+   "ttft_s": 0.624,
+   "prefill_tok_s": 47.6,
+   "decode_tok_s": 64.0,
+   "cache_hit_rate": 0.894,
+   "mtp_offered": 65,
+   "mtp_accepted": 37,
+   "mtp_acceptance": 0.569,
+   "vram_peak_gib": 11.63,
+   "ram_peak_gib": 1.45,
+   "gpu_util_mean": 30.3,
+   "cpu_util_mean": 16.8
+  },
+  {
+   "prompt": "long-24000",
+   "prompt_tokens": 31065,
+   "output_tokens": 92,
+   "ttft_s": 36.376,
+   "prefill_tok_s": 854.1,
+   "decode_tok_s": 53.8,
+   "cache_hit_rate": 0.951,
+   "mtp_offered": 98,
+   "mtp_accepted": 50,
+   "mtp_acceptance": 0.51,
+   "vram_peak_gib": 11.58,
+   "ram_peak_gib": 2.62,
+   "gpu_util_mean": 95.3,
+   "cpu_util_mean": 11.9
+  }
+ ]
+}

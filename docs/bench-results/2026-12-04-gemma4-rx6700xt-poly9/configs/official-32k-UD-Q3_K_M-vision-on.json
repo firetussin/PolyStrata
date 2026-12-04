@@ -1,0 +1,30 @@
+{
+ "exe": "<engine-dir>/strata-poly",
+ "args": [
+  "--model",
+  "<models>/gemma4-UD-Q3_K_M/gemma-4-26B-A4B-it-UD-Q3_K_M.gguf",
+  "--max-context",
+  "32768",
+  "--draft-model",
+  "<models>/gemma4-UD-Q4_K_M/mtp-gemma-4-26B-A4B-it-Q8_0.gguf",
+  "--conversation-cache-mib",
+  "auto",
+  "--kv-whole"
+ ],
+ "tokenizer": "<packs>/gemma4-ud-q4_k_m/tokenizer",
+ "model_name": "gemma-4-26b-a4b-ud-q3_k_m",
+ "lib_dirs": [
+  "<engine-dir>/rocm/lib"
+ ],
+ "backend": "hip",
+ "reasoning_effort": "none",
+ "reasoning_budget_tokens": 512,
+ "vision": {
+  "exe": "<run-dir>/strata-vision",
+  "mmproj": "<models>/gemma4-UD-Q4_K_M/mmproj-F16.gguf",
+  "model": "<models>/gemma4-UD-Q3_K_M/gemma-4-26B-A4B-it-UD-Q3_K_M.gguf",
+  "gpu": false,
+  "max_tokens": 300,
+  "threads": 5
+ }
+}

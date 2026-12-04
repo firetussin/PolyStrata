@@ -1,0 +1,5 @@
+max_context_loaded: 262144 (GGUF native gemma4.context_length; first value tried)
+largest fresh prompt completed: 249,017 tokens (fill step asked for 273,890; prompts were sized without strata_bench's calibration, see ENV.txt)
+at load:
+  strata-poly: loaded in 3.8 s; 601 of 3840 routed experts in VRAM (2.1 GiB), 7 CPU threads
+flags: official setup defaults (--kv-whole, --conversation-cache-mib auto, MTP draft model), only --max-context changed

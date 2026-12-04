@@ -1,0 +1,50 @@
+Using the PolyStrata server already running at http://127.0.0.1:8080.
+Running the suite (about 3-10 minutes) ...
+4K prompt: 3 fresh prompts of about 4096 tokens, 24 new tokens
+  run 1: 3748 tokens, prompt 955.8 tok/s (0 reused), first token 4.094 s
+  run 2: 3748 tokens, prompt 1007.7 tok/s (0 reused), first token 3.922 s
+  run 3: 3748 tokens, prompt 994.7 tok/s (0 reused), first token 3.808 s
+16K prompt: 3 fresh prompts of about 16384 tokens, 24 new tokens
+  run 1: 14920 tokens, prompt 1023.1 tok/s (0 reused), first token 14.881 s
+  run 2: 14920 tokens, prompt 1043.1 tok/s (0 reused), first token 14.868 s
+  run 3: 14920 tokens, prompt 1038.3 tok/s (0 reused), first token 14.432 s
+32K prompt: 3 fresh prompts of about 32768 tokens, 24 new tokens
+  run 1: 29814 tokens, prompt 870.3 tok/s (0 reused), first token 34.944 s
+  run 2: 29814 tokens, prompt 870.2 tok/s (0 reused), first token 34.355 s
+  run 3: 29814 tokens, prompt 869.4 tok/s (0 reused), first token 34.39 s
+64K prompt: 3 fresh prompts of about 65536 tokens, 24 new tokens
+  run 1: 59603 tokens, prompt 629.4 tok/s (0 reused), first token 96.302 s
+  run 2: 59603 tokens, prompt 627.7 tok/s (0 reused), first token 95.12 s
+  run 3: 59603 tokens, prompt 623.1 tok/s (0 reused), first token 95.818 s
+128K prompt: 3 fresh prompts of about 131072 tokens, 24 new tokens
+  run 1: 119182 tokens, prompt 399.4 tok/s (0 reused), first token 301.791 s
+  run 2: 119182 tokens, prompt 397.7 tok/s (0 reused), first token 299.953 s
+  run 3: 119182 tokens, prompt 398.3 tok/s (0 reused), first token 299.505 s
+192K prompt: 1 fresh prompts of about 196608 tokens, 24 new tokens
+  run 1: 178761 tokens, prompt 291.4 tok/s (0 reused), first token 618.89 s
+max-262144 prompt: 1 fresh prompts of about 261844 tokens, 24 new tokens
+  run 1: 238066 tokens, prompt 229.7 tok/s (0 reused), first token 1043.863 s
+fill-262144 prompt: 1 fresh prompts of about 273890 tokens, 24 new tokens
+  run 1: 249017 tokens, prompt 221.0 tok/s (0 reused), first token 1134.571 s
+
+Results (median, range over the runs):
+  4K prompt tok/s                      994.70   (955.80 - 1007.70, n=3)
+  4K first token (s)                     3.92   (3.81 - 4.09, n=3)
+  16K prompt tok/s                    1038.30   (1023.10 - 1043.10, n=3)
+  16K first token (s)                   14.87   (14.43 - 14.88, n=3)
+  32K prompt tok/s                     870.20   (869.40 - 870.30, n=3)
+  32K first token (s)                   34.39   (34.35 - 34.94, n=3)
+  64K prompt tok/s                     627.70   (623.10 - 629.40, n=3)
+  64K first token (s)                   95.82   (95.12 - 96.30, n=3)
+  128K prompt tok/s                    398.30   (397.70 - 399.40, n=3)
+  128K first token (s)                 299.95   (299.50 - 301.79, n=3)
+  192K prompt tok/s                    291.40   (291.40 - 291.40, n=1)
+  192K first token (s)                 618.89   (618.89 - 618.89, n=1)
+  max-262144 prompt tok/s              229.70   (229.70 - 229.70, n=1)
+  max-262144 first token (s)          1043.86   (1043.86 - 1043.86, n=1)
+  fill-262144 prompt tok/s             221.00   (221.00 - 221.00, n=1)
+  fill-262144 first token (s)         1134.57   (1134.57 - 1134.57, n=1)
+
+Report: <run-dir>/extended-ud-q4_k_m-von/results/2026-12-04-community-unknown-gemma-4-26b-a4b-ud-q4-k-m/README.md
+Share it: open a pull request that adds the folder <run-dir>/extended-ud-q4_k_m-von/results/2026-12-04-community-unknown-gemma-4-26b-a4b-ud-q4-k-m (see docs/COMMUNITY_BENCHMARKS.md), or paste README.md into a GitHub issue. Home folders, user and host names and IP addresses are already replaced; read it once before you share it.
+For results other people can compare with, run the standard benchmark: strata bench run (docs/BENCHMARK_PROTOCOL.md).

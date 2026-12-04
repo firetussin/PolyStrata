@@ -1,0 +1,25 @@
+--- load 1 (A-default-run1), engine started 19:53:35Z
+2026-12-04T19:53:34+00:00 <supervisor> Started <server-process> - [<supervisor>] /bin/bash -c "cd <polystrata-checkout>/terminal && exec .venv/bin/python -u serve/server.py --engine strata --config <polystrata-checkout>/terminal/strata-gemma4-ud-q3_k_m.json --host 127.0.0.1 --port 8080".
+2026-12-04T19:53:49+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens)
+--- load 2 (A-default-run2), engine started 19:54:13Z
+2026-12-04T19:54:12+00:00 <supervisor> Started <server-process> - [<supervisor>] /bin/bash -c "cd <polystrata-checkout>/terminal && exec .venv/bin/python -u serve/server.py --engine strata --config <polystrata-checkout>/terminal/strata-gemma4-ud-q3_k_m.json --host 127.0.0.1 --port 8080".
+2026-12-04T19:54:20+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens)
+--- load 3 (A-default-run3), engine started 19:54:45Z
+2026-12-04T19:54:44+00:00 <supervisor> Started <server-process> - [<supervisor>] /bin/bash -c "cd <polystrata-checkout>/terminal && exec .venv/bin/python -u serve/server.py --engine strata --config <polystrata-checkout>/terminal/strata-gemma4-ud-q3_k_m.json --host 127.0.0.1 --port 8080".
+2026-12-04T19:54:53+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens)
+--- load 4 (A-24000-run1), engine started 19:55:18Z
+2026-12-04T19:55:16+00:00 <supervisor> Started <server-process> - [<supervisor>] /bin/bash -c "cd <polystrata-checkout>/terminal && exec .venv/bin/python -u serve/server.py --engine strata --config <polystrata-checkout>/terminal/strata-gemma4-ud-q3_k_m.json --host 127.0.0.1 --port 8080".
+2026-12-04T19:55:25+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens)
+--- load 5 (A-24000-run2), engine started 19:56:13Z
+2026-12-04T19:56:12+00:00 <supervisor> Started <server-process> - [<supervisor>] /bin/bash -c "cd <polystrata-checkout>/terminal && exec .venv/bin/python -u serve/server.py --engine strata --config <polystrata-checkout>/terminal/strata-gemma4-ud-q3_k_m.json --host 127.0.0.1 --port 8080".
+2026-12-04T19:56:20+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens)
+--- load 6 (A-24000-run3), engine started 19:57:09Z
+2026-12-04T19:57:08+00:00 <supervisor> Started <server-process> - [<supervisor>] /bin/bash -c "cd <polystrata-checkout>/terminal && exec .venv/bin/python -u serve/server.py --engine strata --config <polystrata-checkout>/terminal/strata-gemma4-ud-q3_k_m.json --host 127.0.0.1 --port 8080".
+2026-12-04T19:57:16+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens)
+--- load 7 (B-strata_bench), engine started 19:58:04Z
+2026-12-04T19:58:03+00:00 <supervisor> Started <server-process> - [<supervisor>] /bin/bash -c "cd <polystrata-checkout>/terminal && exec .venv/bin/python -u serve/server.py --engine strata --config <polystrata-checkout>/terminal/strata-gemma4-ud-q3_k_m.json --host 127.0.0.1 --port 8080".
+2026-12-04T19:58:11+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens)
+2026-12-04T20:01:14+00:00 <supervisor> Started <server-process> - [<supervisor>] /bin/bash -c "cd <polystrata-checkout>/terminal && exec .venv/bin/python -u serve/server.py --engine strata --config <polystrata-checkout>/terminal/strata-gemma4-ud-q3_k_m.json --host 127.0.0.1 --port 8080".
+2026-12-04T20:01:15+00:00 server: loading the vision encoder ...
+2026-12-04T20:01:22+00:00 server: [strata] images: the image encoder starts with the first picture and stops after 120 s without one; it runs on the CPU, and its RAM is free in between ('"elastic": false' in the vision section keeps it running)
+2026-12-04T20:01:22+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, images on)

@@ -1,0 +1,38 @@
+--- load 1 (A-default-run1), engine started 20:17:16Z
+2026-12-04T20:17:15+00:00 <supervisor> Started <server-process> - [<supervisor>] /bin/bash -c "cd <polystrata-checkout>/terminal && exec .venv/bin/python -u serve/server.py --engine strata --config <polystrata-checkout>/terminal/strata-gemma4-qat-ud-q4_k_xl.json --host 127.0.0.1 --port 8080".
+2026-12-04T20:17:16+00:00 server: loading the vision encoder ...
+2026-12-04T20:17:26+00:00 server: [strata] images: the image encoder starts with the first picture and stops after 120 s without one; it runs on the CPU, and its RAM is free in between ('"elastic": false' in the vision section keeps it running)
+2026-12-04T20:17:26+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, images on)
+--- load 2 (A-default-run2), engine started 20:17:52Z
+2026-12-04T20:17:51+00:00 <supervisor> Started <server-process> - [<supervisor>] /bin/bash -c "cd <polystrata-checkout>/terminal && exec .venv/bin/python -u serve/server.py --engine strata --config <polystrata-checkout>/terminal/strata-gemma4-qat-ud-q4_k_xl.json --host 127.0.0.1 --port 8080".
+2026-12-04T20:17:52+00:00 server: loading the vision encoder ...
+2026-12-04T20:18:02+00:00 server: [strata] images: the image encoder starts with the first picture and stops after 120 s without one; it runs on the CPU, and its RAM is free in between ('"elastic": false' in the vision section keeps it running)
+2026-12-04T20:18:02+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, images on)
+--- load 3 (A-default-run3), engine started 20:18:29Z
+2026-12-04T20:18:28+00:00 <supervisor> Started <server-process> - [<supervisor>] /bin/bash -c "cd <polystrata-checkout>/terminal && exec .venv/bin/python -u serve/server.py --engine strata --config <polystrata-checkout>/terminal/strata-gemma4-qat-ud-q4_k_xl.json --host 127.0.0.1 --port 8080".
+2026-12-04T20:18:29+00:00 server: loading the vision encoder ...
+2026-12-04T20:18:39+00:00 server: [strata] images: the image encoder starts with the first picture and stops after 120 s without one; it runs on the CPU, and its RAM is free in between ('"elastic": false' in the vision section keeps it running)
+2026-12-04T20:18:39+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, images on)
+--- load 4 (A-24000-run1), engine started 20:19:05Z
+2026-12-04T20:19:04+00:00 <supervisor> Started <server-process> - [<supervisor>] /bin/bash -c "cd <polystrata-checkout>/terminal && exec .venv/bin/python -u serve/server.py --engine strata --config <polystrata-checkout>/terminal/strata-gemma4-qat-ud-q4_k_xl.json --host 127.0.0.1 --port 8080".
+2026-12-04T20:19:05+00:00 server: loading the vision encoder ...
+2026-12-04T20:19:15+00:00 server: [strata] images: the image encoder starts with the first picture and stops after 120 s without one; it runs on the CPU, and its RAM is free in between ('"elastic": false' in the vision section keeps it running)
+2026-12-04T20:19:15+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, images on)
+--- load 5 (A-24000-run2), engine started 20:20:04Z
+2026-12-04T20:20:03+00:00 <supervisor> Started <server-process> - [<supervisor>] /bin/bash -c "cd <polystrata-checkout>/terminal && exec .venv/bin/python -u serve/server.py --engine strata --config <polystrata-checkout>/terminal/strata-gemma4-qat-ud-q4_k_xl.json --host 127.0.0.1 --port 8080".
+2026-12-04T20:20:04+00:00 server: loading the vision encoder ...
+2026-12-04T20:20:14+00:00 server: [strata] images: the image encoder starts with the first picture and stops after 120 s without one; it runs on the CPU, and its RAM is free in between ('"elastic": false' in the vision section keeps it running)
+2026-12-04T20:20:14+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, images on)
+--- load 6 (A-24000-run3), engine started 20:21:04Z
+2026-12-04T20:21:03+00:00 <supervisor> Started <server-process> - [<supervisor>] /bin/bash -c "cd <polystrata-checkout>/terminal && exec .venv/bin/python -u serve/server.py --engine strata --config <polystrata-checkout>/terminal/strata-gemma4-qat-ud-q4_k_xl.json --host 127.0.0.1 --port 8080".
+2026-12-04T20:21:04+00:00 server: loading the vision encoder ...
+2026-12-04T20:21:14+00:00 server: [strata] images: the image encoder starts with the first picture and stops after 120 s without one; it runs on the CPU, and its RAM is free in between ('"elastic": false' in the vision section keeps it running)
+2026-12-04T20:21:14+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, images on)
+--- load 7 (B-strata_bench), engine started 20:22:04Z
+2026-12-04T20:22:02+00:00 <supervisor> Started <server-process> - [<supervisor>] /bin/bash -c "cd <polystrata-checkout>/terminal && exec .venv/bin/python -u serve/server.py --engine strata --config <polystrata-checkout>/terminal/strata-gemma4-qat-ud-q4_k_xl.json --host 127.0.0.1 --port 8080".
+2026-12-04T20:22:03+00:00 server: loading the vision encoder ...
+2026-12-04T20:22:13+00:00 server: [strata] images: the image encoder starts with the first picture and stops after 120 s without one; it runs on the CPU, and its RAM is free in between ('"elastic": false' in the vision section keeps it running)
+2026-12-04T20:22:13+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, images on)
+2026-12-04T20:25:29+00:00 server: [strata] images: the image encoder started in 1.0 s, on the CPU
+2026-12-04T20:25:57+00:00 <supervisor> Started <server-process> - [<supervisor>] /bin/bash -c "cd <polystrata-checkout>/terminal && exec .venv/bin/python -u serve/server.py --engine strata --config <run-dir>/extended-ud-q4_k_m-voff/config-262144.json --host 127.0.0.1 --port 8080".
+2026-12-04T20:26:02+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 262144 tokens)

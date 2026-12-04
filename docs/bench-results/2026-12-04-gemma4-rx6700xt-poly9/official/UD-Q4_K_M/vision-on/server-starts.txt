@@ -1,0 +1,36 @@
+--- load 1 (A-default-run1), engine started 12:16:56Z
+2026-12-04T12:16:55+00:00 <supervisor> Started <server-process> - [<supervisor>] <run-dir>/serve.sh.
+2026-12-04T12:16:56+00:00 server: loading the vision encoder ...
+2026-12-04T12:17:01+00:00 server: [strata] images: the image encoder starts with the first picture and stops after 120 s without one; it runs on the CPU, and its RAM is free in between ('"elastic": false' in the vision section keeps it running)
+2026-12-04T12:17:01+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, images on, API key required)
+--- load 2 (A-default-run2), engine started 12:17:24Z
+2026-12-04T12:17:23+00:00 <supervisor> Started <server-process> - [<supervisor>] <run-dir>/serve.sh.
+2026-12-04T12:17:24+00:00 server: loading the vision encoder ...
+2026-12-04T12:17:29+00:00 server: [strata] images: the image encoder starts with the first picture and stops after 120 s without one; it runs on the CPU, and its RAM is free in between ('"elastic": false' in the vision section keeps it running)
+2026-12-04T12:17:29+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, images on, API key required)
+--- load 3 (A-default-run3), engine started 12:17:51Z
+2026-12-04T12:17:50+00:00 <supervisor> Started <server-process> - [<supervisor>] <run-dir>/serve.sh.
+2026-12-04T12:17:51+00:00 server: loading the vision encoder ...
+2026-12-04T12:17:56+00:00 server: [strata] images: the image encoder starts with the first picture and stops after 120 s without one; it runs on the CPU, and its RAM is free in between ('"elastic": false' in the vision section keeps it running)
+2026-12-04T12:17:56+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, images on, API key required)
+--- load 4 (A-24000-run1), engine started 12:18:19Z
+2026-12-04T12:18:18+00:00 <supervisor> Started <server-process> - [<supervisor>] <run-dir>/serve.sh.
+2026-12-04T12:18:19+00:00 server: loading the vision encoder ...
+2026-12-04T12:18:24+00:00 server: [strata] images: the image encoder starts with the first picture and stops after 120 s without one; it runs on the CPU, and its RAM is free in between ('"elastic": false' in the vision section keeps it running)
+2026-12-04T12:18:24+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, images on, API key required)
+--- load 5 (A-24000-run2), engine started 12:19:11Z
+2026-12-04T12:19:10+00:00 <supervisor> Started <server-process> - [<supervisor>] <run-dir>/serve.sh.
+2026-12-04T12:19:11+00:00 server: loading the vision encoder ...
+2026-12-04T12:19:16+00:00 server: [strata] images: the image encoder starts with the first picture and stops after 120 s without one; it runs on the CPU, and its RAM is free in between ('"elastic": false' in the vision section keeps it running)
+2026-12-04T12:19:16+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, images on, API key required)
+--- load 6 (A-24000-run3), engine started 12:20:03Z
+2026-12-04T12:20:02+00:00 <supervisor> Started <server-process> - [<supervisor>] <run-dir>/serve.sh.
+2026-12-04T12:20:03+00:00 server: loading the vision encoder ...
+2026-12-04T12:20:08+00:00 server: [strata] images: the image encoder starts with the first picture and stops after 120 s without one; it runs on the CPU, and its RAM is free in between ('"elastic": false' in the vision section keeps it running)
+2026-12-04T12:20:08+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, images on, API key required)
+--- load 7 (B-strata_bench), engine started 12:20:55Z
+2026-12-04T12:20:54+00:00 <supervisor> Started <server-process> - [<supervisor>] <run-dir>/serve.sh.
+2026-12-04T12:20:55+00:00 server: loading the vision encoder ...
+2026-12-04T12:21:00+00:00 server: [strata] images: the image encoder starts with the first picture and stops after 120 s without one; it runs on the CPU, and its RAM is free in between ('"elastic": false' in the vision section keeps it running)
+2026-12-04T12:21:00+00:00 server: ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens, images on, API key required)
+2026-12-04T12:23:59+00:00 server: [strata] images: the image encoder started in 0.9 s, on the CPU
