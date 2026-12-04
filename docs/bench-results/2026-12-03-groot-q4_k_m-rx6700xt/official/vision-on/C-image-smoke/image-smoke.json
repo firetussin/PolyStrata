@@ -1,0 +1,37 @@
+{
+ "image": "docs/media/terminal-monitor.png (PolyStrata v0.2.20-poly.9)",
+ "image_sha256": "bd9d03b047338bb9d9d055090e7fc3e03d70d9f1a6f8d68876dc2baafb9103ef",
+ "size": [
+  2964,
+  1418
+ ],
+ "question": "Describe this image in two or three sentences: what kind of screen is it and what information does it show?",
+ "elapsed_s": 5.14,
+ "usage": {
+  "prompt_tokens": 311,
+  "completion_tokens": 173,
+  "total_tokens": 484,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "content": "This is a Strata Monitor dashboard screen displaying real-time performance metrics for an AI model serving system, specifically showing the \"qwen3.8-flash-next-gyro-gyro-s 32K\" model in a \"Generating a reply \u00b7 33% [LIVE]\" state. It provides detailed information including model state (Idle/Reading/Generating), CPU load (96%), VRAM usage (10.4/12 GB with 3,099 experts cached), GPU temperature (59\u00b0C), power consumption (116W), recent request history with timestamps and token counts, and system RAM usage (47.7/63 GB). The screen also shows context fill at 30% (10K/32K), disk read activity, and various navigation commands for the monitoring interface.",
+ "reasoning_chars": 0,
+ "verdict": "PASS with one error",
+ "checked_by": "submitter, compared against the image by eye",
+ "correct": [
+  "screen = Strata Monitor dashboard",
+  "model qwen3.8-flash-next-gyro-gyro-s 32K",
+  "Generating a reply 33% [LIVE]",
+  "VRAM 10.4/12 GB, 3,099 experts cached",
+  "GPU temp 59 C",
+  "power 116 W",
+  "system RAM 47.7/63 GB",
+  "context fill 30% (10K/32K)",
+  "recent requests table, disk read, navigation keys"
+ ],
+ "errors": [
+  "said 'CPU load (96%)': 96% is the GPU load; CPU shows 92%"
+ ]
+}

@@ -1,0 +1,4 @@
+max_context_loaded: 262144
+largest prompt completed: 261487 tokens (fill step)
+at load: strata-poly: loaded in 3.4 s; 1275 of 5248 routed experts in VRAM (2.2 GiB), 8 CPU threads
+flags: part 3 baseline flags (--kv-whole --threads 8 --vram-reserve-mib 1024 --conversation-cache-mib 4096), only --max-context changed

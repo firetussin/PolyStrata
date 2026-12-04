@@ -1,0 +1,28 @@
+{
+ "exe": "<polystrata-checkout>/terminal/engine-poly/strata-poly",
+ "args": [
+  "--model",
+  "<models>/GrootTeam_Groot-19B-A3B-261023-Q4_K_M.gguf",
+  "--max-context",
+  "32768",
+  "--conversation-cache-mib",
+  "auto",
+  "--kv-whole"
+ ],
+ "tokenizer": "<packs>/groot-bartowski-q4_k_m/tokenizer",
+ "model_name": "groot-19b-a3b-261023-q4_k_m",
+ "lib_dirs": [
+  "<polystrata-checkout>/terminal/engine-poly/rocm/lib"
+ ],
+ "port": 8080,
+ "reasoning_effort": "none",
+ "reasoning_budget_tokens": 512,
+ "vision": {
+  "exe": "<groot-dir>/strata-vision",
+  "mmproj": "<models>/mmproj-GrootTeam_Groot-19B-A3B-261023-bf16.gguf",
+  "model": "<models>/GrootTeam_Groot-19B-A3B-261023-Q4_K_M.gguf",
+  "gpu": false,
+  "max_tokens": 300,
+  "threads": 6
+ }
+}

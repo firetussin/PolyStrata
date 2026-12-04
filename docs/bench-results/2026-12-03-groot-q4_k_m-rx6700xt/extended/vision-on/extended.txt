@@ -1,0 +1,39 @@
+Using the PolyStrata server already running at http://127.0.0.1:8080.
+Running the suite (about 3-10 minutes) ...
+4K prompt: 3 fresh prompts of about 4096 tokens, 24 new tokens
+  run 1: 3939 tokens, prompt 1404.9 tok/s (0 reused), first token 2.931 s
+  run 2: 3939 tokens, prompt 1452.4 tok/s (0 reused), first token 2.848 s
+  run 3: 3939 tokens, prompt 1433.4 tok/s (0 reused), first token 2.827 s
+16K prompt: 3 fresh prompts of about 16384 tokens, 24 new tokens
+  run 1: 15716 tokens, prompt 1254.3 tok/s (0 reused), first token 12.603 s
+  run 2: 15716 tokens, prompt 1259.0 tok/s (0 reused), first token 12.752 s
+  run 3: 15716 tokens, prompt 1251.4 tok/s (0 reused), first token 12.658 s
+32K prompt: 3 fresh prompts of about 32768 tokens, 24 new tokens
+  run 1: 31373 tokens, prompt 945.1 tok/s (0 reused), first token 33.284 s
+  run 2: 31373 tokens, prompt 941.7 tok/s (0 reused), first token 33.434 s
+  run 3: 31373 tokens, prompt 941.8 tok/s (0 reused), first token 33.428 s
+64K prompt: 3 fresh prompts of about 65536 tokens, 24 new tokens
+  run 1: 62691 tokens, prompt 618.2 tok/s (0 reused), first token 101.519 s
+  run 2: 62691 tokens, prompt 616.5 tok/s (0 reused), first token 101.855 s
+  run 3: 62691 tokens, prompt 615.6 tok/s (0 reused), first token 102.0 s
+128K prompt: 3 fresh prompts of about 131072 tokens, 24 new tokens
+  run 1: 125277 tokens, prompt 363.2 tok/s (0 reused), first token 345.027 s
+  run 2: 125277 tokens, prompt 362.6 tok/s (0 reused), first token 345.771 s
+  run 3: 125277 tokens, prompt 361.3 tok/s (0 reused), first token 346.983 s
+192K prompt: 1 fresh prompts of about 196608 tokens, 24 new tokens
+  run 1: 187757 tokens, prompt 257.0 tok/s (0 reused), first token 730.976 s
+max-262144 prompt: 1 fresh prompts of about 261844 tokens, 24 new tokens
+  run 1: 249993 tokens, prompt 199.1 tok/s (0 reused), first token 1255.778 s
+Traceback (most recent call last):
+  File "<run-dir>/extended.py", line 18, in <module>
+    sys.exit(B.main())
+             ~~~~~~^^
+  File "<polystrata-poly6-checkout>/terminal/tools/strata_bench.py", line 1185, in main
+    d = write_results(res, parent, red, log_excerpt(log_path) if log_path else [])
+  File "<polystrata-poly6-checkout>/terminal/tools/strata_bench.py", line 1077, in write_results
+    (d / "README.md").write_text(red(render_readme(res)), encoding="utf-8")
+                                     ~~~~~~~~~~~~~^^^^^
+  File "<polystrata-poly6-checkout>/terminal/tools/strata_bench.py", line 986, in render_readme
+    f"- 4K / 16K{' / 32K' if 'prompt' in res['results'] and '32K' in res['results']['prompts'] else ''} prompts: generated word lists sized by a calibration request, "
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: argument of type 'NoneType' is not iterable

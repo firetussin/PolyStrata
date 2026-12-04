@@ -1,0 +1,43 @@
+Using the PolyStrata server already running at http://127.0.0.1:8080.
+Running the suite (about 3-10 minutes) ...
+4K prompt: 3 fresh prompts of about 4096 tokens, 24 new tokens
+  run 1: 3939 tokens, prompt 1408.3 tok/s (0 reused), first token 2.921 s
+  run 2: 3939 tokens, prompt 1443.4 tok/s (0 reused), first token 2.857 s
+  run 3: 3939 tokens, prompt 1442.5 tok/s (0 reused), first token 2.812 s
+16K prompt: 3 fresh prompts of about 16384 tokens, 24 new tokens
+  run 1: 15716 tokens, prompt 1253.3 tok/s (0 reused), first token 12.615 s
+  run 2: 15716 tokens, prompt 1255.2 tok/s (0 reused), first token 12.806 s
+  run 3: 15716 tokens, prompt 1251.6 tok/s (0 reused), first token 12.654 s
+32K prompt: 3 fresh prompts of about 32768 tokens, 24 new tokens
+  run 1: 31373 tokens, prompt 945.9 tok/s (0 reused), first token 33.261 s
+  run 2: 31373 tokens, prompt 939.9 tok/s (0 reused), first token 33.5 s
+  run 3: 31373 tokens, prompt 940.8 tok/s (0 reused), first token 33.464 s
+64K prompt: 3 fresh prompts of about 65536 tokens, 24 new tokens
+  run 1: 62691 tokens, prompt 617.3 tok/s (0 reused), first token 101.663 s
+  run 2: 62691 tokens, prompt 615.7 tok/s (0 reused), first token 101.979 s
+  run 3: 62691 tokens, prompt 616.0 tok/s (0 reused), first token 101.935 s
+128K prompt: 3 fresh prompts of about 131072 tokens, 24 new tokens
+  run 1: 125277 tokens, prompt 362.9 tok/s (0 reused), first token 345.384 s
+  run 2: 125277 tokens, prompt 362.3 tok/s (0 reused), first token 346.013 s
+  run 3: 125277 tokens, prompt 362.6 tok/s (0 reused), first token 345.765 s
+192K prompt: 1 fresh prompts of about 196608 tokens, 24 new tokens
+  run 1: 187757 tokens, prompt 256.6 tok/s (0 reused), first token 732.047 s
+max-262144 prompt: 1 fresh prompts of about 261844 tokens, 24 new tokens
+  run 1: 249993 tokens, prompt 199.0 tok/s (0 reused), first token 1256.389 s
+fill-262144 prompt: 1 fresh prompts of about 273890 tokens, 24 new tokens
+  run 1: 261487 tokens, prompt 191.0 tok/s (0 reused), first token 1369.37 s
+
+Results (median, range over the runs):
+Traceback (most recent call last):
+  File "<run-dir>/extended.py", line 20, in <module>
+    sys.exit(B.main())
+             ~~~~~~^^
+  File "<polystrata-poly6-checkout>/terminal/tools/strata_bench.py", line 1187, in main
+    say(red(short_table(res)))
+            ~~~~~~~~~~~^^^^^
+  File "<polystrata-poly6-checkout>/terminal/tools/strata_bench.py", line 1064, in short_table
+    m = summary_metrics(res["results"])
+  File "<polystrata-poly6-checkout>/terminal/tools/strata_bench.py", line 460, in summary_metrics
+    m = {"chat decode tok/s": out["chat"].get("decode_tps"), "chat first token (s)": out["chat"].get("ttft_s")}
+                              ~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable

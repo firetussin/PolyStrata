@@ -1,0 +1,19 @@
+group,mode,window_utc,groot_process_rss_peak_gib,card_vram_peak_gib,ct_cgroup_peak_gib_context_only,note
+official A default,vision-on,12:07:46-12:08:57,,11.63,,not sampled (RSS sampling started 12:09:42)
+official A 24000,vision-on,12:09:45-12:11:22,12.26,11.63,46.02,runs 2-3 only
+official B strata_bench,vision-on,12:11:22-12:13:58,12.6,,48.76,
+extended D steps 4K-250K,vision-on,12:15:22-13:13:31,18.5,,54.16,server at 262144
+extended D fill 261K,vision-on,13:14:00-13:37:43,13.81,,45.78,
+official A default,vision-off,13:38:19-13:39:31,12.26,11.63,43.74,
+official A 24000,vision-off,13:39:31-13:41:58,12.26,11.63,43.63,
+official B strata_bench,vision-off,13:41:58-13:44:33,12.59,,46.38,
+extended D steps 4K-250K,vision-off,13:44:45-14:42:00,18.54,,53.57,server at 262144
+extended D 250K + fill 261K,vision-off,14:42:00-15:05:42,13.86,,45.81,
+practical-64k (E),vision-off,see results.json,14.9,10.96,,per-request peaks sampled by the run script
+tuned-64k combined-A_kvq8+split2,vision-off,see results.json,13.48,10.98,,per-request peaks sampled by the run script
+tuned-64k combined-B_kvq8+split2+pb2048,vision-off,see results.json,13.45,10.95,,per-request peaks sampled by the run script
+tuned-64k kv-q8_0+split-attend-2,vision-off,see results.json,13.48,10.98,,per-request peaks sampled by the run script
+tuned-64k kv-q8_0,vision-off,see results.json,13.48,10.98,,per-request peaks sampled by the run script
+tuned-64k prompt-batch-2048,vision-off,see results.json,13.81,10.99,,per-request peaks sampled by the run script
+tuned-64k reserve-512,vision-off,see results.json,14.13,11.45,,per-request peaks sampled by the run script
+tuned-64k threads-6,vision-off,see results.json,13.98,10.95,,per-request peaks sampled by the run script

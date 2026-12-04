@@ -1,0 +1,1 @@
+strata-poly: loaded in 5.9 s; 3755 of 5248 routed experts in VRAM (6.6 GiB), 8 CPU threads

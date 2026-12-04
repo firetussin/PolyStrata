@@ -1,0 +1,191 @@
+[
+ {
+  "label": "4K",
+  "tokens": 4096,
+  "runs": 3,
+  "metrics_before": {
+   "since": 1796300120.6301146,
+   "requests": 0,
+   "prompt_tokens": 0,
+   "reused": 0,
+   "output_tokens": 0,
+   "prompt_ms": 0.0,
+   "decode_ms": 0.0,
+   "drafts_offered": 0,
+   "drafts_accepted": 0
+  },
+  "metrics_after": {
+   "since": 1796300120.6301146,
+   "requests": 3,
+   "prompt_tokens": 11817,
+   "reused": 0,
+   "output_tokens": 72,
+   "prompt_ms": 8264.0,
+   "decode_ms": 1512.5,
+   "drafts_offered": 53,
+   "drafts_accepted": 22
+  }
+ },
+ {
+  "label": "16K",
+  "tokens": 16384,
+  "runs": 3,
+  "metrics_before": {
+   "since": 1796300120.6301146,
+   "requests": 3,
+   "prompt_tokens": 11817,
+   "reused": 0,
+   "output_tokens": 72,
+   "prompt_ms": 8264.0,
+   "decode_ms": 1512.5,
+   "drafts_offered": 53,
+   "drafts_accepted": 22
+  },
+  "metrics_after": {
+   "since": 1796300120.6301146,
+   "requests": 6,
+   "prompt_tokens": 58965,
+   "reused": 0,
+   "output_tokens": 144,
+   "prompt_ms": 45835.8,
+   "decode_ms": 3051.4999999999995,
+   "drafts_offered": 102,
+   "drafts_accepted": 40
+  }
+ },
+ {
+  "label": "32K",
+  "tokens": 32768,
+  "runs": 3,
+  "metrics_before": {
+   "since": 1796300120.6301146,
+   "requests": 6,
+   "prompt_tokens": 58965,
+   "reused": 0,
+   "output_tokens": 144,
+   "prompt_ms": 45835.8,
+   "decode_ms": 3051.4999999999995,
+   "drafts_offered": 102,
+   "drafts_accepted": 40
+  },
+  "metrics_after": {
+   "since": 1796300120.6301146,
+   "requests": 9,
+   "prompt_tokens": 153084,
+   "reused": 0,
+   "output_tokens": 216,
+   "prompt_ms": 145658.9,
+   "decode_ms": 4706.7,
+   "drafts_offered": 134,
+   "drafts_accepted": 53
+  }
+ },
+ {
+  "label": "64K",
+  "tokens": 65536,
+  "runs": 3,
+  "metrics_before": {
+   "since": 1796300120.6301146,
+   "requests": 9,
+   "prompt_tokens": 153084,
+   "reused": 0,
+   "output_tokens": 216,
+   "prompt_ms": 145658.9,
+   "decode_ms": 4706.7,
+   "drafts_offered": 134,
+   "drafts_accepted": 53
+  },
+  "metrics_after": {
+   "since": 1796300120.6301146,
+   "requests": 12,
+   "prompt_tokens": 341157,
+   "reused": 0,
+   "output_tokens": 288,
+   "prompt_ms": 450604.60000000003,
+   "decode_ms": 6885.9,
+   "drafts_offered": 160,
+   "drafts_accepted": 60
+  }
+ },
+ {
+  "label": "128K",
+  "tokens": 131072,
+  "runs": 3,
+  "metrics_before": {
+   "since": 1796300120.6301146,
+   "requests": 12,
+   "prompt_tokens": 341157,
+   "reused": 0,
+   "output_tokens": 288,
+   "prompt_ms": 450604.60000000003,
+   "decode_ms": 6885.9,
+   "drafts_offered": 160,
+   "drafts_accepted": 60
+  },
+  "metrics_after": {
+   "since": 1796300120.6301146,
+   "requests": 15,
+   "prompt_tokens": 716988,
+   "reused": 0,
+   "output_tokens": 360,
+   "prompt_ms": 1487759.0,
+   "decode_ms": 9735.300000000001,
+   "drafts_offered": 182,
+   "drafts_accepted": 71
+  }
+ },
+ {
+  "label": "192K",
+  "tokens": 196608,
+  "runs": 1,
+  "metrics_before": {
+   "since": 1796300120.6301146,
+   "requests": 15,
+   "prompt_tokens": 716988,
+   "reused": 0,
+   "output_tokens": 360,
+   "prompt_ms": 1487759.0,
+   "decode_ms": 9735.300000000001,
+   "drafts_offered": 182,
+   "drafts_accepted": 71
+  },
+  "metrics_after": {
+   "since": 1796300120.6301146,
+   "requests": 16,
+   "prompt_tokens": 904745,
+   "reused": 0,
+   "output_tokens": 384,
+   "prompt_ms": 2218355.9,
+   "decode_ms": 10914.6,
+   "drafts_offered": 189,
+   "drafts_accepted": 76
+  }
+ },
+ {
+  "label": "max-262144",
+  "tokens": 261844,
+  "runs": 1,
+  "metrics_before": {
+   "since": 1796300120.6301146,
+   "requests": 16,
+   "prompt_tokens": 904745,
+   "reused": 0,
+   "output_tokens": 384,
+   "prompt_ms": 2218355.9,
+   "decode_ms": 10914.6,
+   "drafts_offered": 189,
+   "drafts_accepted": 76
+  },
+  "metrics_after": {
+   "since": 1796300120.6301146,
+   "requests": 17,
+   "prompt_tokens": 1154738,
+   "reused": 0,
+   "output_tokens": 408,
+   "prompt_ms": 3473826.5999999996,
+   "decode_ms": 12293.7,
+   "drafts_offered": 194,
+   "drafts_accepted": 80
+  }
+ }
+]

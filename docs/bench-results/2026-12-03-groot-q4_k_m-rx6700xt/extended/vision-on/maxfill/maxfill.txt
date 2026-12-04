@@ -1,0 +1,19 @@
+Using the PolyStrata server already running at http://127.0.0.1:8080.
+Running the suite (about 3-10 minutes) ...
+fill-262144 prompt: 1 fresh prompts of about 273890 tokens, 24 new tokens
+  run 1: 261487 tokens, prompt 191.2 tok/s (0 reused), first token 1368.029 s
+
+Results (median, range over the runs):
+Traceback (most recent call last):
+  File "<run-dir>/extended.py", line 20, in <module>
+    sys.exit(B.main())
+             ~~~~~~^^
+  File "<polystrata-poly6-checkout>/terminal/tools/strata_bench.py", line 1187, in main
+    say(red(short_table(res)))
+            ~~~~~~~~~~~^^^^^
+  File "<polystrata-poly6-checkout>/terminal/tools/strata_bench.py", line 1064, in short_table
+    m = summary_metrics(res["results"])
+  File "<polystrata-poly6-checkout>/terminal/tools/strata_bench.py", line 460, in summary_metrics
+    m = {"chat decode tok/s": out["chat"].get("decode_tps"), "chat first token (s)": out["chat"].get("ttft_s")}
+                              ~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable

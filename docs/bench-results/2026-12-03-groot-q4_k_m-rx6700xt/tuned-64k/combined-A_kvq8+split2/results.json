@@ -1,0 +1,99 @@
+{
+ "label": "tuned - 64K, nonstandard settings",
+ "config": "combined-A_kvq8+split2",
+ "speed": [
+  {
+   "prompt_tokens": 29919,
+   "reused": 0,
+   "prefill_tok_s": 972.7,
+   "generated": 256,
+   "decode_tok_s": 69.6,
+   "mtp_kept": "133/221",
+   "mtp_kept_pct": 60.2,
+   "ttft_s": 30.98,
+   "elapsed_s": 34.66,
+   "vram_peak_gib_card": 10.98,
+   "groot_process_rss_peak_gib": 13.02,
+   "answer": "# Summary of the PolyStrata Manual\n\nThis manual describes **PolyStrata**, a project that enables running large AI models locally on a normal PC, models that typically require server-grade hardware. It operates two engines: `strata`, which runs Qwen3.8-Flash-Next, and `strata-poly`, which runs GLM 5.3 Flash and other experimental models. The server, web app, and API are shared between both engines; a run config simply names the engine to start.\n\nThe manual focuses heavily on **GLM 5.3 Flash (`strata-poly`)**, which is described as early-stage and experimental. It has been tested primarily on Linux with an NVIDIA card (RTX 5090, 32 GB VRAM), a Xeon Platinum 8470Q CPU, and 120 GiB of RAM, built with CUDA 12.8. Performance benchmarks compare `strata-poly` against llama.cpp (a fork by neurall), showing `strata-poly` writes answers at 46\u201366 tokens/s and reads prompts at 641\u2013817 tokens/s, significantly outperforming llama.cpp's 25.",
+   "reasoning_chars": 0,
+   "step": "32K",
+   "run": 1
+  },
+  {
+   "prompt_tokens": 29919,
+   "reused": 0,
+   "prefill_tok_s": 919.2,
+   "generated": 256,
+   "decode_tok_s": 92.5,
+   "mtp_kept": "158/220",
+   "mtp_kept_pct": 71.8,
+   "ttft_s": 32.578,
+   "elapsed_s": 35.35,
+   "vram_peak_gib_card": 10.98,
+   "groot_process_rss_peak_gib": 13.03,
+   "answer": "# Summary of the PolyStrata Manual\n\nThis manual describes **PolyStrata**, a project that enables running large AI models locally on a normal PC, models that typically require server-grade hardware. It operates two engines: `strata`, which runs Qwen3.8-Flash-Next, and `strata-poly`, which runs GLM 5.3 Flash and other experimental models. The server, web app, and API are shared between both engines; a run config simply names the engine to start.\n\n## GLM 5.3 Flash (`strata-poly`)\n\nThe `strata-poly` engine runs GLM 5.3 Flash, sitting beside `strata`, which continues to run Qwen3.8-Flash-Next. Performance measurements were taken on an RTX 5090 (32 GB VRAM), a Xeon Platinum 8470Q CPU (24 threads), and 120 GiB RAM, built with CUDA 12.8. The primary model tested is `GLM-5.3-Flash-GSQ-RCO-3.0bit-q4kattn.gguf` (113.6 GB, 32K context).",
+   "reasoning_chars": 0,
+   "step": "32K",
+   "run": 2
+  },
+  {
+   "prompt_tokens": 62573,
+   "reused": 0,
+   "prefill_tok_s": 595.1,
+   "generated": 256,
+   "decode_tok_s": 79.0,
+   "mtp_kept": "150/203",
+   "mtp_kept_pct": 73.9,
+   "ttft_s": 105.204,
+   "elapsed_s": 108.44,
+   "vram_peak_gib_card": 10.98,
+   "groot_process_rss_peak_gib": 13.17,
+   "answer": "# Detailed Summary of the PolyStrata GLM 5.3 Flash Manual\n\nThis manual describes **PolyStrata**, a project that enables running large AI models locally on a normal PC, alongside the Strata project it is built upon. It introduces a second engine called `strata-poly`, which runs **GLM 5.3 Flash**, sitting beside the original `strata` engine that runs Qwen3.8-Flash-Next. The server, web app, and API remain identical for both engines; a run configuration simply names the engine to start.\n\n## GLM 5.3 Flash Overview\n\nGLM 5.3 Flash is the largest model in the PolyStrata lineup, requiring substantial hardware. It needs **Linux and an NVIDIA card (RTX 20 or newer)**, specifically tested on a 32 GB card. The model file is 79 to 114 GB depending on the size chosen, and setup estimates 60 to 96 GB of RAM beside the card, depending on the size. Three sizes are supported:\n\n1. **3.0BIT**: The whole model with 288 routed experts per layer (114 GB file, 96 GB RAM",
+   "reasoning_chars": 0,
+   "step": "60K",
+   "run": 1
+  },
+  {
+   "prompt_tokens": 62573,
+   "reused": 0,
+   "prefill_tok_s": 593.3,
+   "generated": 256,
+   "decode_tok_s": 77.3,
+   "mtp_kept": "150/215",
+   "mtp_kept_pct": 69.8,
+   "ttft_s": 105.523,
+   "elapsed_s": 108.84,
+   "vram_peak_gib_card": 10.98,
+   "groot_process_rss_peak_gib": 13.48,
+   "answer": "# Summary of the PolyStrata GLM 5.3 Flash Manual\n\nThis manual details the **strata-poly** engine, a second engine added to PolyStrata that runs **GLM 5.3 Flash** alongside the original `strata` engine, which continues to run Qwen3.8-Flash-Next. The server, web app, and API remain identical for both engines; a run configuration simply names the engine to start. The manual emphasizes that this is early-stage development, with the project having been tested primarily on Linux with one NVIDIA card (including two RTX 3080s and an RTX 5090 with 32 GB VRAM), and on Windows by a user with a 24 GB card and 128 GB of RAM.\n\n## Performance and Measurement\nThe engine's performance was measured on an RTX 5090 (32 GB VRAM), a Xeon Platinum 8470Q CPU (24 threads), and 120 GiB of RAM, built with CUDA 12.8. Using the `GLM-5.3-Flash-GSQ-RCO-3.0bit-q4kattn.gguf` model",
+   "reasoning_chars": 0,
+   "step": "60K",
+   "run": 2
+  }
+ ],
+ "recall": {
+  "prompt_tokens": 60348,
+  "reused": 0,
+  "prefill_tok_s": 608.4,
+  "generated": 439,
+  "decode_tok_s": 84.2,
+  "mtp_kept": "279/348",
+  "mtp_kept_pct": 80.2,
+  "ttft_s": 99.245,
+  "elapsed_s": 104.46,
+  "vram_peak_gib_card": 10.98,
+  "groot_process_rss_peak_gib": 13.48,
+  "answer": "- The harbour master's cat is named Quillon Bexby.\n- The observatory's spare key is hidden under the seventh lavender pot.\n- The 1987 regional chess final was won by a dentist called Ottavia Marsh.",
+  "reasoning_chars": 1413,
+  "found": {
+   "start": true,
+   "middle": true,
+   "end": true
+  },
+  "facts": {
+   "start": "The harbour master's cat is named Quillon Bexby.",
+   "middle": "The spare key for the observatory is hidden under the seventh lavender pot.",
+   "end": "The 1987 regional chess final was won by a dentist called Ottavia Marsh."
+  }
+ }
+}

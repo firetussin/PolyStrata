@@ -1,0 +1,14 @@
+{
+ "args": [
+  "--max-context",
+  "65536",
+  "--conversation-cache-mib",
+  "4096",
+  "--kv-whole",
+  "--threads",
+  "8",
+  "--vram-reserve-mib",
+  "512"
+ ],
+ "env": null
+}
