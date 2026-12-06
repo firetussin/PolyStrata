@@ -5,6 +5,23 @@ poly.11 numbers are recomputed from `A/*/results.json`, `mirror/*.json`, `needle
 Change = poly.11 against poly.10 run 1 (last night), as in `COMPARE-poly10-poly11.csv`. Medians over 3 runs
 (chat: 9 requests; agent: 15 turns). tok/s = tokens per second; s = seconds.
 
+## Report-template Results table (strata_bench.py, poly.11 runs)
+
+| Configuration | Actual prompt tokens | Reused tokens | Generated tokens | Runs | Prompt tok/s median and range | Decode tok/s median and range | TTFT seconds median and range |
+| --- | ---: | ---: | ---: | ---: | --- | --- | --- |
+| Qwen4 UD-Q4_K_XL, poly.11, short chat | 57 (54-62) | 0 | 100 (100-100) | 9 | not measured | 63.9 (56.2-77.5) | 0.72 (0.68-1.13) |
+| Qwen4 UD-Q4_K_XL, poly.11, 4K prompt, fresh | 4020 (4020-4020) | 0 (0-0) | 24 (24-24) | 3 | 992.4 (950.3-996.0) | not measured | 4.33 (4.28-4.35) |
+| Qwen4 UD-Q4_K_XL, poly.11, 16K prompt, fresh | 16058 (16058-16058) | 0 (0-0) | 24 (24-24) | 3 | 1249.4 (1236.2-1252.8) | not measured | 13.26 (13.19-13.34) |
+| Qwen4 UD-Q4_K_XL, poly.11, 32K prompt, fresh | 32049 (32049-32049) | 0 (0-0) | 24 (24-24) | 3 | 1259.0 (1258.8-1266.2) | not measured | 25.95 (25.38-25.96) |
+| Qwen4 UD-Q4_K_XL, poly.11, agent session, follow-up turns | 14933 (14917-14949) at the last turn | 11985 (11969-12001) at the last turn | up to 64 | 3 | 793.5 (638.3-845.9) | 69.1 (55.8-74.7) | 4.25 (2.80-4.49) |
+| Qwen3.6 UD-Q4_K_M, poly.11, short chat | 46 (43-51) | 0 | 100 (100-100) | 9 | not measured | 95.7 (80.7-107.4) | 0.73 (0.68-0.80) |
+| Qwen3.6 UD-Q4_K_M, poly.11, 4K prompt, fresh | 4019 (4019-4019) | 0 (0-0) | 24 (24-24) | 3 | 1070.2 (872.8-1144.1) | not measured | 3.95 (3.80-4.92) |
+| Qwen3.6 UD-Q4_K_M, poly.11, 16K prompt, fresh | 16058 (16058-16058) | 0 (0-0) | 24 (24-24) | 3 | 1142.9 (1107.4-1147.6) | not measured | 14.52 (14.36-14.83) |
+| Qwen3.6 UD-Q4_K_M, poly.11, 32K prompt, fresh | 32049 (32049-32049) | 0 (0-0) | 24 (24-24) | 3 | 888.4 (884.9-888.7) | not measured | 36.41 (36.11-36.60) |
+| Qwen3.6 UD-Q4_K_M, poly.11, agent session, follow-up turns | 14976 (14972-14978) at the last turn | 11973 (11971-11975) at the last turn | up to 64 | 3 | 768.6 (665.1-929.2) | 91.3 (75.3-105.1) | 4.08 (2.62-4.90) |
+
+Medians and ranges over the requests that returned a token. The agent row covers turns 1-5 of 3 sessions.
+
 ## Qwen4-35B-A3B UD-Q4_K_XL, 64K: poly.11 against two poly.10 runs
 
 | Metric | poly.11 | poly.10 run 1 | poly.10 run 2 | Change |
@@ -94,4 +111,4 @@ Change = poly.11 against poly.10 run 1 (last night), as in `COMPARE-poly10-poly1
 
 ## Check
 
-MATCH: 126 recomputed values against SUMMARY.csv and COMPARE-poly10-poly11.csv, 0 differ.
+MATCH: 129 checks of recomputed values against SUMMARY.csv, COMPARE-poly10-poly11.csv, the tool's own tables and README.md, 0 differ.

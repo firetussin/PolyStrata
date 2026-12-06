@@ -6,8 +6,12 @@ poly.11 numbers come from the raw results: A/*/results.json (tools/strata_bench.
 memavail.txt and vram.txt.  The poly.10 numbers are the rows in REFERENCE/, copied unchanged from two earlier exports
 (their raw files are in those exports, not here).
 
+It also writes the Results table of the report template in docs/COMMUNITY_BENCHMARKS.md from A/*/results.json,
+checks it against the table strata_bench.py wrote into A/*/README.md, and checks that README.md carries it unchanged.
+
 Run: python tables.py            (writes tables.md next to this file and prints the check)
-Exit 1 if a recomputed number does not match SUMMARY.csv or COMPARE-poly10-poly11.csv.
+Exit 1 if a recomputed number does not match SUMMARY.csv, COMPARE-poly10-poly11.csv or the tool's own table, or if
+README.md does not carry the template table.
 """
 import csv
 import glob
@@ -37,6 +41,114 @@ def med(xs):
 
 def p(*parts):
     return os.path.join(D, *parts)
+
+
+# ---- Report-template Results table (docs/COMMUNITY_BENCHMARKS.md), from strata_bench.py's results.json
+# Every cell is recomputed from the individual requests in results.json, with the statistics strata_bench.py uses
+# (median and range over the requests that returned a token, rounded to 3 places before printing).
+# The agent row adds two cells the tool prints as "see below": the reused tokens at the last turn and the prompt
+# speed over the follow-up turns. The 4K/16K/32K rows give the generated tokens as counted (the tool prints "24 cap").
+# The other cells are checked against the Results table that strata_bench.py wrote into its own README.md.
+TEMPLATE_HEAD = ["| Configuration | Actual prompt tokens | Reused tokens | Generated tokens | Runs | "
+                 "Prompt tok/s median and range | Decode tok/s median and range | TTFT seconds median and range |",
+                 "| --- | ---: | ---: | ---: | ---: | --- | --- | --- |"]
+
+
+def sb_stat(values):
+    v = [x for x in values if isinstance(x, (int, float))]
+    if not v:
+        return None
+    return {"median": round(statistics.median(v), 3), "min": round(min(v), 3), "max": round(max(v), 3), "n": len(v)}
+
+
+def sb_fmt(s, digits=1):
+    if not s:
+        return "not measured"
+    return f"{s['median']:.{digits}f} ({s['min']:.{digits}f}-{s['max']:.{digits}f})"
+
+
+def sb_template_rows(results_path, label):
+    """[(row cells), ...] for one strata_bench.py results.json; cells as strings."""
+    R = json.load(open(results_path, encoding="utf-8"))["results"]
+    rows = []
+    good = [q for q in R["chat"]["requests"] if q["ok"]]
+    if good:
+        rows.append([f"{label}, short chat", sb_fmt(sb_stat(q["prompt_tokens"] for q in good), 0), "0",
+                     sb_fmt(sb_stat(q["generated_tokens"] for q in good), 0), str(len(good)), "not measured",
+                     sb_fmt(sb_stat(q["decode_tps"] for q in good)), sb_fmt(sb_stat(q["ttft_s"] for q in good), 2)])
+    for k, v in R["prompts"].items():
+        good = [q for q in v["requests"] if q["ok"]]
+        rows.append([f"{label}, {k} prompt, fresh", sb_fmt(sb_stat(q["prompt_tokens"] for q in good), 0),
+                     sb_fmt(sb_stat(q["reused_tokens"] or 0 for q in good), 0),
+                     sb_fmt(sb_stat(q["generated_tokens"] for q in good), 0), str(len(good)),
+                     sb_fmt(sb_stat(q["prompt_tps"] for q in good)), "not measured",
+                     sb_fmt(sb_stat(q["ttft_s"] for q in good), 2)])
+    a = R.get("agent")
+    if a:
+        follow = [[d for d in s if d["ok"] and d["turn"] > 0] for s in a["sessions"]]
+        follow = [s for s in follow if s]
+        turns = [d for s in follow for d in s]
+        rows.append([f"{label}, agent session, follow-up turns",
+                     sb_fmt(sb_stat(s[-1]["prompt_tokens"] for s in follow), 0) + " at the last turn",
+                     sb_fmt(sb_stat(s[-1]["reused_tokens"] for s in follow), 0) + " at the last turn",
+                     "up to 64", str(len(follow)), sb_fmt(sb_stat(d["prompt_tps"] for d in turns)),
+                     sb_fmt(sb_stat(d["decode_tps"] for d in turns)), sb_fmt(sb_stat(d["ttft_s"] for d in turns), 2)])
+    return rows
+
+
+def sb_tool_rows(readme_path):
+    """The Results table rows that strata_bench.py wrote into its README.md, keyed by configuration."""
+    out, on = {}, False
+    for line in open(readme_path, encoding="utf-8"):
+        if line.startswith("| Configuration |"):
+            on = True
+            continue
+        if on and line.startswith("| ---"):
+            continue
+        if on and line.startswith("|"):
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            out[cells[0]] = cells
+        elif on:
+            break
+    return out
+
+
+def sb_check(rows, label, readme_path):
+    """Differences between our rows and the tool's own table (the cells we fill differently are skipped)."""
+    tool, bad = sb_tool_rows(readme_path), []
+    for r in rows:
+        key = r[0][len(label) + 2:]
+        t = tool.get(key)
+        if t is None:
+            bad.append(f"{label} {key}: not in the tool's README")
+            continue
+        for i, (mine, theirs) in enumerate(zip(r, t)):
+            if i == 0:
+                continue
+            if key.endswith("prompt, fresh") and i == 3:
+                # the tool prints "24 cap"; we print the counted tokens, which must all be 24
+                if theirs != "24 cap" or mine != "24 (24-24)":
+                    bad.append(f"{label} {key} generated: {mine} vs {theirs}")
+                continue
+            if key.startswith("agent") and i in (2, 5):
+                if theirs != "see below":
+                    bad.append(f"{label} {key} col {i}: tool has {theirs}")
+                continue
+            if mine != theirs:
+                bad.append(f"{label} {key} col {i}: {mine} vs {theirs}")
+    return bad
+
+
+def md_rows(rows):
+    return ["| " + " | ".join(r) + " |" for r in rows]
+
+
+def readme_has(readme_path, lines):
+    """True when the README carries these table lines, in order, as one block."""
+    if not os.path.isfile(readme_path):
+        return False
+    text = open(readme_path, encoding="utf-8").read()
+    return "\n".join(lines) in text
 
 
 def bench(cfg):
@@ -178,12 +290,36 @@ def main():
             if abs(float(ref[rc][k]) - float(r[col])) > 1e-9:
                 bad.append(f"COMPARE {c} {k} {col}: REFERENCE {ref[rc][k]} vs {r[col]}")
 
+    # ---- report-template Results table
+    TLABEL = {"P11-qwen4-q4kxl": "Qwen4 UD-Q4_K_XL, poly.11", "P11-qwen36-q4km": "Qwen3.6 UD-Q4_K_M, poly.11"}
+    trows = []
+    for c in P11:
+        rj = glob.glob(p(c, "A", "*", "results.json"))[0]
+        rows = sb_template_rows(rj, TLABEL[c])
+        n_checked += 1
+        bad += sb_check(rows, TLABEL[c], os.path.join(os.path.dirname(rj), "README.md"))
+        trows += rows
+    template = TEMPLATE_HEAD + md_rows(trows)
+    readme = os.path.join(HERE, "README.md")
+    if not os.path.isfile(readme):
+        readme = os.path.join(HERE, "README.draft.md")
+    n_checked += 1
+    if not readme_has(readme, template):
+        bad.append(f"{os.path.basename(readme)} does not carry the template Results table as written here")
+
     # ---- tables.md
     L = ["# Tables (written by tables.py from the raw files; do not edit by hand)", "",
          "poly.11 numbers are recomputed from `A/*/results.json`, `mirror/*.json`, `needle/*.json`, `memavail.txt` and",
          "`vram.txt` of each config. poly.10 numbers are the rows in `REFERENCE/`, copied unchanged from two earlier exports.",
          "Change = poly.11 against poly.10 run 1 (last night), as in `COMPARE-poly10-poly11.csv`. Medians over 3 runs",
          "(chat: 9 requests; agent: 15 turns). tok/s = tokens per second; s = seconds.", ""]
+
+    L.append("## Report-template Results table (strata_bench.py, poly.11 runs)")
+    L.append("")
+    L += template
+    L.append("")
+    L.append("Medians and ranges over the requests that returned a token. The agent row covers turns 1-5 of 3 sessions.")
+    L.append("")
 
     def cmp_table(c, metrics, title):
         refs = REF[c]
@@ -255,7 +391,8 @@ def main():
     L.append("## Check")
     L.append("")
     status = "MATCH" if not bad else "MISMATCH"
-    L.append(f"{status}: {n_checked} recomputed values against SUMMARY.csv and COMPARE-poly10-poly11.csv, "
+    L.append(f"{status}: {n_checked} checks of recomputed values against SUMMARY.csv, COMPARE-poly10-poly11.csv, "
+             f"the tool's own tables and README.md, "
              f"{len(bad)} differ.")
     L += [f"- {b}" for b in bad]
     L.append("")
