@@ -235,7 +235,7 @@ This page is built by `python tools/bench_results_index.py` (`--check` fails whe
 | [2026-12-04-community-rtx-a5000-laptop-qwen4-dflash2-vs-mtp](2026-12-04-community-rtx-a5000-laptop-qwen4-dflash2-vs-mtp/) | Community benchmark on NVIDIA RTX A5000 Laptop GPU: Qwen4-35B-A3B with DFlash2, with the embedded MTP and with no drafter | 31 |
 | [2026-12-04-community-rx-9070-xt-qwen4-35b-a3b-ud-iq4-xs](2026-12-04-community-rx-9070-xt-qwen4-35b-a3b-ud-iq4-xs/) | Community benchmark on AMD Radeon RX 9070 XT | 4 |
 | [2026-12-05-community-rx-7900-xtx-flash-next-coder-uncensored-mtp](2026-12-05-community-rx-7900-xtx-flash-next-coder-uncensored-mtp/) | Community benchmark on AMD Radeon RX 7900 XTX | 25 |
-| [2026-12-05-rx6700xt-poly10-official-baseline](2026-12-05-rx6700xt-poly10-official-baseline/) | Ten models on an RX 6700 XT 12 GB (AMD HIP), poly.10 setup defaults | 520 |
+| [2026-12-05-rx6700xt-poly10-official-baseline](2026-12-05-rx6700xt-poly10-official-baseline/) | Community benchmark on AMD Radeon RX 6700 XT | 520 |
 
 ## Loose files
 
